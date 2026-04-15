@@ -1,13 +1,4 @@
-let desconto, cashback;
-
-valor = Number(prompt("Escreva o valor da sua compra: "));
-
-if (isNaN(valor)) { alert("voçê não digitou um número") 
-
-} else if (valor >= 150) {
-        desconto = valor - (valor * 2 / 100)
-        alert(`A sua compra deu o valor de ${valor} reais e será descontado ${valor - desconto} um valor e terá um valor novo: ${desconto} `);
-    } else {
-        cashback = valor * 2 / 100;
-        alert(`A sua compra não ultrapassou  os ${valor} reais, então você reberá um cashback no valor de: ${cashback} `)
-    }
+let altura = Number(prompt("digite sua altura: "));
+if (isNaN(altura)) { alert("você não digitou um número!") }
+else if (altura >= 1.40) { alert("Seu acesso está liberado para o brinquedo!") }
+else { alert("Você não atingiu a altura!") };

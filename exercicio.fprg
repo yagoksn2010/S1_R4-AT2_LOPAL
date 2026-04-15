@@ -1,27 +1,25 @@
 <?xml version="1.0"?>
 <flowgorithm fileversion="4.2">
     <attributes>
-        <attribute name="name" value="exercicio1"/>
+        <attribute name="name" value="exercicio"/>
         <attribute name="authors" value="I1HN"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-15 09:59:44 "/>
-        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjA5OjE5OjUyICI7MjMxMA=="/>
-        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjA5OjU5OjQ0ICI7MTsyNDIz"/>
+        <attribute name="saved" value="2026-04-15 02:38:03 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjEyOjE2OjM0ICI7MjMwMQ=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjAyOjM4OjAzICI7MzsyNDEw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="valor, desconto, cashback" type="Real" array="False" size=""/>
-            <output expression="&quot;insira o valor da compra:&quot;" newline="True"/>
-            <input variable="valor"/>
-            <if expression="valor &gt;= 150">
+            <declare name="altura" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite a sua altura: &quot;" newline="True"/>
+            <input variable="altura"/>
+            <if expression="altura &gt;= 1.40">
                 <then>
-                    <assign variable="desconto" expression="valor - (valor *2/100)"/>
-                    <output expression="&quot;A sua compra ultrapassou o limete de 150 reais agora ser&#225; descontado um valor e ter&#225; um valor novo de: &quot; &amp;desconto" newline="True"/>
+                    <output expression="&quot;Seu acesso est&#225; liberado para o brinquedo!&quot;" newline="True"/>
                 </then>
                 <else>
-                    <assign variable="cashback" expression="valor * 2/100"/>
-                    <output expression="&quot;A sua compra n&#227;o ultrapassou  os 150 reais, ent&#227;o voc&#234; reber&#225; um cashback no valor de: &quot; &amp;tofixed (valor, 2)" newline="True"/>
+                    <output expression="&quot;Voc&#234; n&#227;o atingiu a altura!&quot;" newline="True"/>
                 </else>
             </if>
         </body>
