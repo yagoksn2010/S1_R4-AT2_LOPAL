@@ -1,4 +1,8 @@
-let altura = Number(prompt("digite sua altura: "));
-if (isNaN(altura)) { alert("você não digitou um número!") }
-else if (altura >= 1.40) { alert("Seu acesso está liberado para o brinquedo!") }
-else { alert("Você não atingiu a altura!") };
+let senha = prompt("crie uma senha para o seu castro:");
+let senhaNovamente = prompt("Digite sua senha novamente para a confirmação:");
+
+if (senha == senhaNovamente) {
+    alert("seu acesso está permitido!")
+} else {
+    alert("seu acesso foi negado!")
+};

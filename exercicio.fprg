@@ -4,22 +4,24 @@
         <attribute name="name" value="exercicio"/>
         <attribute name="authors" value="I1HN"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-15 02:38:03 "/>
-        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjEyOjE2OjM0ICI7MjMwMQ=="/>
-        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjAyOjM4OjAzICI7MzsyNDEw"/>
+        <attribute name="saved" value="2026-04-15 03:19:41 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjAyOjU4OjQzICI7MjMwNg=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTI5OzIwMjYtMDQtMTU7IjAzOjE5OjQxICI7MzsyNDEy"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="altura" type="Real" array="False" size=""/>
-            <output expression="&quot;Digite a sua altura: &quot;" newline="True"/>
-            <input variable="altura"/>
-            <if expression="altura &gt;= 1.40">
+            <declare name="senha, senhanoVamente" type="String" array="False" size=""/>
+            <output expression="&quot;crie uma senha para o seu castro: &quot;" newline="True"/>
+            <input variable="senha"/>
+            <output expression="&quot;Digite sua senha novamente para a confirma&#231;&#227;o: &quot;" newline="True"/>
+            <input variable="senhanovamente"/>
+            <if expression="senha = senhanovamente">
                 <then>
-                    <output expression="&quot;Seu acesso est&#225; liberado para o brinquedo!&quot;" newline="True"/>
+                    <output expression="&quot;seu acesso est&#225; permitido!&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;Voc&#234; n&#227;o atingiu a altura!&quot;" newline="True"/>
+                    <output expression="&quot;seu acesso foi negado!&quot;" newline="True"/>
                 </else>
             </if>
         </body>
