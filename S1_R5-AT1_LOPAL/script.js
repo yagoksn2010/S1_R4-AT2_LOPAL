@@ -1,12 +1,9 @@
-let numero1 = Number(prompt("digite um número:"));
+let opcao
 
-if (isNaN(numero1)) {
-    alert("digite um número!");
-} else {
-    for (let i = 1; i < 11; i = i + 1) {
-        let multiplicacao = numero1 * i;
+// do while caso seja falsa ele executar pelo menos 1 vez;
+do opcao = Number(prompt("1- inserir produto | 2- listar produto | 3- sair"));
 
-        alert(`${numero1} X ${i} = ${multiplicacao}`);
+while (opcao != 3){
 
-    }
+    alert("sistema encerrado");
 }
