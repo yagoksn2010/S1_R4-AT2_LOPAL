@@ -1,7 +1,12 @@
-let soma = 0;
+let numero1 = Number(prompt("digite um número:"));
 
-for (let i = 1; i <= 10; i++) {
+if (isNaN(numero1)) {
+    alert("digite um número!");
+} else {
+    for (let i = 1; i < 11; i = i + 1) {
+        let multiplicacao = numero1 * i;
 
-    soma = soma + i;
-alert(soma);
+        alert(`${numero1} X ${i} = ${multiplicacao}`);
+
+    }
 }
