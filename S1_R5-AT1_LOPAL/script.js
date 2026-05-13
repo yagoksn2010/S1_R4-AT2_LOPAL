@@ -1,9 +1,17 @@
-let opcao
+let numero;
+let soma = 0;
+let media = 0;
+let quantidadeDeNum = -1;
 
-// do while caso seja falsa ele executar pelo menos 1 vez;
-do opcao = Number(prompt("1- inserir produto | 2- listar produto | 3- sair"));
+while (numero != 0) {
+    numero = Number(prompt("insira um número: (se caso você queira encerrar digite o número 0)"));
+if (isNaN(numero)) {
+    alert("você não digitou um número!");
+} else {
+    soma = soma + numero;
+    quantidadeDeNum = quantidadeDeNum + 1;
+    media = soma / quantidadeDeNum;
 
-while (opcao != 3){
-
-    alert("sistema encerrado");
 }
+}
+alert(`quantidades de números inseridos ${quantidadeDeNum} soma total: ${soma} media: ${media}`);
